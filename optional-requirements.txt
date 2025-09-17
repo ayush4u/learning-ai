@@ -1,0 +1,7 @@
+# Optional heavy dependencies
+# Install via: pip install -r optional-requirements.txt
+
+# PyTorch CPU-only (Windows): please consult https://pytorch.org/get-started/locally/
+# The exact package string depends on your Python version; keeping generic here.
+torch
+torchvision

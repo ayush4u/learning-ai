@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Datasets (keep placeholder)
+datasets/*
+!datasets/.gitkeep
+
+# IDE
+.vscode/
+.idea/
